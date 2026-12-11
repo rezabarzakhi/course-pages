@@ -6,7 +6,7 @@
     "label": "گروه MBA فناوری اطلاعات در تلگرام",
     "url": "https://t.me/khu_mba_it_405"
   },
-  "updated": "1405-09-05",
+  "updated": "1405-09-21",
   "courses": [
     {
       "slug": "mis",
@@ -56,6 +56,18 @@
           "video": "http://mba-it.ir/vids/mis/04-bbb-1415.mp4",
           "transcript": "transcripts/mis/04-1415.txt",
           "note": "1De9MqahcN7p3fz99gZ2fpoea3Vof2mcX"
+        },
+        {
+          "n": 5,
+          "date": null,
+          "code": "۱۷۷۰",
+          "note": "1kgoG0tvP4dHNwXebkW6p0jFIW5FM1kCu"
+        },
+        {
+          "n": 6,
+          "date": null,
+          "code": "۳۳۳۶",
+          "note": "1TKYdY4u3J93xZcfpGRJq9obtCnwxeVw9"
         }
       ],
       "resources": [
@@ -417,6 +429,24 @@
           "transcript": "transcripts/economics/03-1377.txt",
           "note": "1dB1lxOE_A3_B2_l6CEjG6EIjH6toI63E",
           "flag": "text-only"
+        },
+        {
+          "n": 4,
+          "date": null,
+          "code": "۱۷۴۳",
+          "note": "1tIC2rAMrl9uVkvnthFLdG1YgyQVQkI45"
+        },
+        {
+          "n": 5,
+          "date": null,
+          "code": "۱۸۵۲",
+          "note": "1Y1WdnwAYhauxJdcaFwyY4Ex3RMGEfHN9"
+        },
+        {
+          "n": 6,
+          "date": null,
+          "code": "۲۷۱۴",
+          "note": "1YmtTnJMIHkgPqkhHbYABEVD7geahT22p"
         }
       ],
       "extraVideos": [
