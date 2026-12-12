@@ -61,12 +61,16 @@
           "n": 5,
           "date": null,
           "code": "۱۷۷۰",
+          "video": "http://mba-it.ir/vids/mis/05-bbb-1770.mp4",
+          "transcript": "transcripts/mis/05-1770.txt",
           "note": "1kgoG0tvP4dHNwXebkW6p0jFIW5FM1kCu"
         },
         {
           "n": 6,
           "date": null,
           "code": "۳۳۳۶",
+          "video": "http://mba-it.ir/vids/mis/06-bbb-3336.mp4",
+          "transcript": "transcripts/mis/06-3336.txt",
           "note": "1TKYdY4u3J93xZcfpGRJq9obtCnwxeVw9"
         }
       ],
@@ -434,18 +438,24 @@
           "n": 4,
           "date": null,
           "code": "۱۷۴۳",
+          "video": "http://mba-it.ir/vids/economics/05-bbb-1743.mp4",
+          "transcript": "transcripts/economics/05-1743.txt",
           "note": "1tIC2rAMrl9uVkvnthFLdG1YgyQVQkI45"
         },
         {
           "n": 5,
           "date": null,
           "code": "۱۸۵۲",
+          "video": "http://mba-it.ir/vids/economics/06-bbb-1852.mp4",
+          "transcript": "transcripts/economics/06-1852.txt",
           "note": "1Y1WdnwAYhauxJdcaFwyY4Ex3RMGEfHN9"
         },
         {
           "n": 6,
           "date": null,
           "code": "۲۷۱۴",
+          "video": "http://mba-it.ir/vids/economics/07-bbb-2714.mp4",
+          "transcript": "transcripts/economics/07-2714.txt",
           "note": "1YmtTnJMIHkgPqkhHbYABEVD7geahT22p"
         }
       ],
