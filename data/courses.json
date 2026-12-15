@@ -173,6 +173,24 @@
           "video": "http://mba-it.ir/vids/organization/07-bbb-1530.mp4",
           "transcript": "transcripts/organization/07-1530.txt",
           "note": "1HHmpHP4mDOYAdC0nFvV3HDJr6Hh8pLpZ"
+        },
+        {
+          "n": 8,
+          "date": null,
+          "code": "۱۸۶۴",
+          "seconds": 8798,
+          "video": "https://mba-it.ir/vids/organization/08-bbb-1864.mp4",
+          "transcript": "transcripts/organization/08-1864.txt",
+          "note": "1fMvvLNKD03qYOe7H2ZP3nk-vkycz4WLM"
+        },
+        {
+          "n": 9,
+          "date": null,
+          "code": "۴۳۲۸",
+          "seconds": 8219,
+          "video": "https://mba-it.ir/vids/organization/09-bbb-4328.mp4",
+          "transcript": "transcripts/organization/09-4328.txt",
+          "note": "1nVulYA4ykkVCyvsms1b3pSHLqWQnrv8G"
         }
       ],
       "resources": [
@@ -283,6 +301,15 @@
           "video": "http://mba-it.ir/vids/marketing/07-bbb-1503.mp4",
           "transcript": "transcripts/marketing/07-1503.txt",
           "note": "1o7JThgn_e_00WekYWJXHwntxx6Nl6bWG"
+        },
+        {
+          "n": 8,
+          "date": null,
+          "code": "۳۹۵۸",
+          "seconds": 3919,
+          "video": "https://mba-it.ir/vids/marketing/08-bbb-3958.mp4",
+          "transcript": "transcripts/marketing/08-3958.txt",
+          "note": "1UwhPFZDsZmgCCKVbQh1LiYLildSKyVzx"
         }
       ],
       "resources": [
@@ -359,6 +386,24 @@
           "video": "http://mba-it.ir/vids/selected-topics/03-bbb-1559.mp4",
           "transcript": "transcripts/selected-topics/05-1559.txt",
           "note": "1-Z-p9B1tJ8sxh2-fBTzWR_72MwSOg9Eu"
+        },
+        {
+          "n": 6,
+          "date": null,
+          "code": "۱۸۹۶",
+          "seconds": 6323,
+          "video": "https://mba-it.ir/vids/selected-topics/04-bbb-1896.mp4",
+          "transcript": "transcripts/selected-topics/06-1896.txt",
+          "note": "1CdNTUvxCSI1FbwRgHHguhK6a0jwGB17V"
+        },
+        {
+          "n": 7,
+          "date": null,
+          "code": "۴۵۶۳",
+          "seconds": 8413,
+          "video": "https://mba-it.ir/vids/selected-topics/05-bbb-4563.mp4",
+          "transcript": "transcripts/selected-topics/07-4563.txt",
+          "note": "1z7JQPtReDO5VgKRCMSYGhYrQjanpXkkL"
         }
       ],
       "resources": [
