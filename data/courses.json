@@ -6,7 +6,7 @@
     "label": "گروه MBA فناوری اطلاعات در تلگرام",
     "url": "https://t.me/khu_mba_it_405"
   },
-  "updated": "1405-09-21",
+  "updated": "1405-10-01",
   "courses": [
     {
       "slug": "mis",
@@ -191,6 +191,15 @@
           "video": "https://mba-it.ir/vids/organization/09-bbb-4328.mp4",
           "transcript": "transcripts/organization/09-4328.txt",
           "note": "1nVulYA4ykkVCyvsms1b3pSHLqWQnrv8G"
+        },
+        {
+          "n": 10,
+          "date": null,
+          "code": "۹۰۲۲",
+          "seconds": 7587,
+          "video": "https://mba-it.ir/vids/organization/10-bbb-9022.mp4",
+          "transcript": "transcripts/organization/10-9022.txt",
+          "note": "1UoTRh4qI8wAe6lIRfAWAJmFZy03vkDO8"
         }
       ],
       "resources": [
@@ -310,6 +319,15 @@
           "video": "https://mba-it.ir/vids/marketing/08-bbb-3958.mp4",
           "transcript": "transcripts/marketing/08-3958.txt",
           "note": "1UwhPFZDsZmgCCKVbQh1LiYLildSKyVzx"
+        },
+        {
+          "n": 9,
+          "date": null,
+          "code": "۸۴۰۴",
+          "seconds": 3781,
+          "video": "https://mba-it.ir/vids/marketing/09-bbb-8404.mp4",
+          "transcript": "transcripts/marketing/09-8404.txt",
+          "note": "1KfjoL2gEtad7_hripu3dpgzkOO3yeZq2"
         }
       ],
       "resources": [
@@ -404,6 +422,15 @@
           "video": "https://mba-it.ir/vids/selected-topics/05-bbb-4563.mp4",
           "transcript": "transcripts/selected-topics/07-4563.txt",
           "note": "1z7JQPtReDO5VgKRCMSYGhYrQjanpXkkL"
+        },
+        {
+          "n": 8,
+          "date": null,
+          "code": "۹۳۸۹",
+          "seconds": 7406,
+          "video": "https://mba-it.ir/vids/selected-topics/06-bbb-9389.mp4",
+          "transcript": "transcripts/selected-topics/06-9389.txt",
+          "note": "1MbtJLeg5quQ_oCRre6Dbl0Dc8uXgFd-8"
         }
       ],
       "resources": [
@@ -510,6 +537,15 @@
           "video": "http://mba-it.ir/vids/economics/07-bbb-2714.mp4",
           "transcript": "transcripts/economics/07-2714.txt",
           "note": "1YmtTnJMIHkgPqkhHbYABEVD7geahT22p"
+        },
+        {
+          "n": 7,
+          "date": null,
+          "code": "۶۲۳۱",
+          "seconds": 6930,
+          "video": "https://mba-it.ir/vids/economics/08-bbb-6231.mp4",
+          "transcript": "transcripts/economics/08-6231.txt",
+          "note": "1hGFDyteeUV0njmDZ5xBOf18cynPgw-ax"
         }
       ],
       "extraVideos": [
